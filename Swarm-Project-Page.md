@@ -1,6 +1,6 @@
-##Swarm: a Docker-native clustering system
+##Roadmap
 
-![Docker Swarm Logo](https://github.com/docker/swarm/blob/master/logo.png?raw=true "Docker Swarm Logo")
+[Roadmap](https://github.com/docker/swarm/blob/master/ROADMAP.md)
 
 ---
 
