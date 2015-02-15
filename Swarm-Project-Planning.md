@@ -4,7 +4,7 @@
 
 ###Release Planning
 
-| Date        | Project Page                                                                                                                     |
+| Date        | Milestone Project Page                                                                                                                     |
 |-------------|---------------------------------------------------------------------------------------------------------------------------------|
 | TBD        | [1.0.0](/docker/swarm/wiki/1.0.0) |
 | TBD        | [0.2.0 "beta"](/docker/swarm/wiki/0.2.0-"beta") |
