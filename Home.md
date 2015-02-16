@@ -31,12 +31,12 @@
 
 ###Releases
 
-| Date        | Milestone                                                                                                                   |
-|-------------|---------------------------------------------------------------------------------------------------------------------------------|
-| TBD        | [1.0.0](/docker/swarm/wiki/1.0.0) |
-| TBD        | [0.2.0 "beta"](/docker/swarm/wiki/0.2.0-"beta") |
-| 02/17/2015 | [0.1.0 "beta"](/docker/swarm/wiki/0.1.0-"beta") |
-| 12/04/2014 | [0.0.1 "alpha"](/amylindburg/testing/wiki/0.0.1-"alpha")  |
+| Date        | Milestone           | Description |
+|-------------|---------------------|----|
+| TBD        | [1.0.0](/docker/swarm/wiki/1.0.0) ||
+| TBD        | [0.2.0 "beta"](/docker/swarm/wiki/0.2.0-"beta") | |
+| 02/17/2015 | [0.1.0 "beta"](/docker/swarm/wiki/0.1.0-"beta") | |
+| 12/04/2014 | [0.0.1 "alpha"](/amylindburg/testing/wiki/0.0.1-"alpha")  | |
 
 ---
 
