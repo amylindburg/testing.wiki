@@ -1,5 +1,12 @@
 # Swarm Project Page
 
+###Roadmap Goals
+* Security
+* [Scheduler](https://waffle.io/docker/swarm?label=scheduler)
+* Multi-Tenancy
+* API Matching
+* Extensibility
+
 ###Release Planning
 
 ![](https://github.com/amylindburg/testing/blob/master/swarm_roadmap.png)
