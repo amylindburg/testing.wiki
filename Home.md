@@ -1,10 +1,5 @@
 # Swarm Project Page
-
-### Roadmap
-[ROADMAP.md](https://github.com/docker/swarm/blob/master/ROADMAP.md)
-
 ---
-
 ###Releases
 
 ![](https://github.com/amylindburg/testing/blob/master/swarm_roadmap.png)
