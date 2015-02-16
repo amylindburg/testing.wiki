@@ -1,5 +1,6 @@
-### Bi-weekly Meetings
-* Alternate Mondays, 11:00am-12:00pm PST
+### Open Meetings
+* Alternate Mondays
+** 11:00am-12:00pm PST
 * Goal: Define work in Iteration
 * _Instructions to join..._
 
