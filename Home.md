@@ -12,12 +12,3 @@
 | Production | [1.0.0](/docker/swarm/wiki/1.0.0) | TBD |
 ---
 
-###Roadmap Goals
-* Security
-* [Scheduler](https://waffle.io/docker/swarm?label=scheduler)
-* Multi-Tenancy
-* API Matching
-* Extensibility
-
-
-
