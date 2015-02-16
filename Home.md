@@ -1,6 +1,6 @@
 # Swarm Project Page
 ---
-###Releases
+###Release Planning
 
 ![](https://github.com/amylindburg/testing/blob/master/swarm_roadmap.png)
 
