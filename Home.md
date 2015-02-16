@@ -1,4 +1,4 @@
-# Swarm Project Planning
+# Swarm Project Page
 
 ### Roadmap
 [ROADMAP.md](https://github.com/docker/swarm/blob/master/ROADMAP.md)
