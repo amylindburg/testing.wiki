@@ -3,13 +3,6 @@
 ### Roadmap
 [ROADMAP.md](https://github.com/docker/swarm/blob/master/ROADMAP.md)
 
-### Weekly Meetings
-* Alternate Mondays, 11:00 AM PST
-* _Instructions to join..._
-
-### Weekly Report
-* _Link to Weekly Report_
-
 ---
 
 ###Releases
