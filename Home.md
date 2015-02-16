@@ -1,7 +1,7 @@
 # Swarm Project Planning
 
 ### Roadmap
-[Roadmap](https://github.com/docker/swarm/blob/master/ROADMAP.md)
+[ROADMAP.md](https://github.com/docker/swarm/blob/master/ROADMAP.md)
 
 ### Weekly Meetings
 * Alternate Mondays, 11:00 AM PST
