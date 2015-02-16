@@ -5,4 +5,4 @@
 * _Instructions to join..._
 
 ### Weekly Report
-* _Link to Weekly Report_
+* _Link to Weekly Report page..._
