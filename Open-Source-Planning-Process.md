@@ -19,6 +19,7 @@ Proposals and issues can be opened by anyone; every member of the Community is w
 The Roadmap gets delivered progressively via Releases, which are designated by GitHub Milestones. 
 
 Release Milestones are defined as follows:
+
 1.  **Maintainers** triage the Community backlog and organize the Release Milestones
 2. Milestones are then presented during the Swarm Planning Meeting where contributors and other maintainers get to provide their input. Items might be moved to different milestones or discarded altogether based on the outcome of the meeting.
 
