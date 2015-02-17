@@ -1,9 +1,9 @@
 # Project Planning
 
-The Swarm Project incorporates a community-driven approach to project planning, as described in our Open-Source Process page.
+Swarm releases are planned by Maintainers, Contributors, and the Community as described in our [Open-Source Process]( ).
 
-### Release Planning
- 
+### Release Roadmap
+
 ![](https://github.com/amylindburg/testing/blob/master/swarm_graphic.png)
 
 | Milestone | Version | Date |
