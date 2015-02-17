@@ -10,7 +10,7 @@ A lightweight process that emphasizes openness and ensures that the Community is
 * **Community** Every user is part of the community.
 
 ### Open Roadmap
-The Swarm Roadmap is publicly exposed for anyone to see. Maintainers propose the Roadmap, and it gets discussed and refined in Planning Meetings. The Roadmap gets delivered progressively via Releases, which are designated by using GitHub Milestones.
+The Swarm Roadmap is publicly exposed for anyone to see. Maintainers propose the Roadmap, and it gets discussed and refined in Planning Meetings.
 
 ### Releases
  Each Release has a corresponding Release Planning Page, which contains the scope of the Release and defines the features, architectural issues, and issues that are to be addressed.
