@@ -21,7 +21,7 @@ The Roadmap gets delivered progressively via Releases, which are designated by G
 Release Milestones are defined as follows:
 
 1. Maintainers triage the Community backlog and organize the Release Milestones
-2. Milestones during Planning Meetings where Contributors and other Maintainers have the opportunity to provide their feedback. 
+2. Milestones get reviewed during Planning Meetings where Contributors and other Maintainers have the opportunity to provide their feedback. 
 
 Items might be moved to different milestones or discarded altogether based on the outcome of the meeting.
 
