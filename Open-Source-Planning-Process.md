@@ -1,9 +1,9 @@
 ### Goal
 A lightweight, community-driven process that emphasizes openness and ensures that contributors are an integral part of the process.
 
-### Roles
+### Who
 
-| Title | Description |
+| Title | Role |
 |---|---|
 | Maintainers | Maintainers lead the project. Their duties include enforcing the vision of the project, reviewing and integrating contributions and proposing a roadmap. |
 | Contributors | Significant contributors, partners, major users. |
