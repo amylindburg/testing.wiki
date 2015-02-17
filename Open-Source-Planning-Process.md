@@ -10,7 +10,7 @@ A lightweight process that emphasizes openness and ensures that the Community is
 * **Community** Every user is part of the community.
 
 ### Open Roadmap
-The Swarm Roadmap is publicly exposed for anyone to see. Maintainers propose the Roadmap, and it gets discussed in Planning Meetings.
+The Swarm Roadmap is publicly exposed for anyone to see. Maintainers propose the Roadmap, and it gets discussed and refined in Planning Meetings.
 
 ### Planning Meetings
 Major decisions affecting the Roadmap and/or Project Scope occur during these bi-weekly meetings, which are open to the Community; see [Planning Meetings](https://github.com/amylindburg/testing/wiki/Planning-Meetings).
