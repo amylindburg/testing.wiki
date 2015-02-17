@@ -12,14 +12,15 @@ A lightweight process that emphasizes openness and ensures that the Community is
 ### Open Roadmap
 The Swarm Roadmap is publicly exposed for anyone to see. Maintainers propose the Roadmap, and it gets discussed and refined in Planning Meetings.
 
-### Releases
-The Roadmap gets delivered progressively via Releases, which are designated by GitHub Milestones. Each Release has a corresponding Release Planning Page, which contains the scope of the Release and defines the features, architectural issues, and issues that are to be addressed.
+### Release Milestones
+The Roadmap gets delivered progressively via Releases, which are designated by GitHub Milestones. 
 
-The process around milestones is as follows:
+The process around defining Release Milestones is as follows:
 * Proposals and issues can be opened by anyone and every member of the community is welcome to participate in the discussion by providing feedback or offering counter-proposals.
 * Maintainers are responsible for triaging the community backlog and organizing into milestones.
 * Milestones are then presented during the Swarm Planning Meeting where contributors and other maintainers get to provide their input. Items might be moved to different milestones or discarded altogether based on the outcome of the meeting.
 
+Each Release has a corresponding Release Planning Page, which contains the scope of the Release and defines the features, architectural issues, and issues that are to be addressed.
 ### Planning Meetings
 Major decisions affecting the Roadmap and/or Project Scope occur during these bi-weekly meetings, which are open to the Community; see [Planning Meetings](https://github.com/amylindburg/testing/wiki/Planning-Meetings).
 
