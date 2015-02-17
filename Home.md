@@ -3,7 +3,7 @@
 The Swarm Project is planned by Maintainers, Contributors, and the Community via an [Open-Source Process](https://github.com/amylindburg/testing/wiki/Open-Source-Planning-Process).
 
 ## Release Roadmap
-Project Pages for recent and upcoming Releases.
+
 ![](https://github.com/amylindburg/testing/blob/master/swarm_graphic.png)
 
 | Milestone | Version | Date |
