@@ -11,6 +11,7 @@ A lightweight, community-driven process that emphasizes openness and ensures tha
 Major decisions affecting the Roadmap and/or Project Scope occur during these bi-weekly meetings which are open to the Community; see [Planning Meetings](https://github.com/amylindburg/testing/wiki/Planning-Meetings).
 
 ### Weekly Report
+An update compiled by the Maintainers which contains a summary of the progress accomplished during the past week: features, bugs, milestones, releases, etc. This report is available [here]() and (is shared with the community via x).
 
 ### Open Roadmap
 
