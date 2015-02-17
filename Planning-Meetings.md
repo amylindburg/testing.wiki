@@ -1,5 +1,5 @@
 ### What
-Every major decision affecting the roadmap and scope of the project must occur during this meeting.
+Every major decision affecting the roadmap and scope of the project occurs during this meeting.
 
 ### Who
 The meeting includes all interested parties:
