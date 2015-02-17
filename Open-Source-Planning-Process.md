@@ -1,7 +1,7 @@
-# Goal
+### Goal
 A lightweight, community-driven process that emphasizes openness and ensures that contributors are an integral part of the process.
 
-# Terminology
+### Terminology
 
 | Role | Description |
 |---|---|
@@ -9,15 +9,15 @@ A lightweight, community-driven process that emphasizes openness and ensures tha
 | Contributors | Significant contributors, partners, major users. |
 | Community | Every Swarm user is part of the community. |
 
-# Planning Meetings
+### Planning Meetings
 Major decisions affecting..
 
-# Weekly Report
+### Weekly Report
 
-# Open Roadmap
+### Open Roadmap
 
-# Releases
+### Releases
 
-# Effort Coodination
+### Effort Coordination
 
-# Tooling
+### Tooling
