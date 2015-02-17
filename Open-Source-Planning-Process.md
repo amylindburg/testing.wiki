@@ -16,7 +16,7 @@ The Swarm Roadmap is publicly exposed for anyone to see. Maintainers propose the
 Proposals and issues can be opened by anyone; every member of the Community is welcome to participate in the discussion by providing feedback and/or offering counter-proposals. See [CONTRIBUTING.md](https://github.com/docker/swarm/blob/master/CONTRIBUTING.md).
 
 ### Release Milestones
-The Roadmap gets delivered progressively via Releases, which are designated by GitHub Milestones. Each Release has a corresponding Release Planning Page, which contains the scope of the Release and defines the features, architectural issues, and issues that are to be addressed.
+The Roadmap gets delivered progressively via Releases, which are designated by GitHub Milestones. Every Release Milestone has a corresponding Release Planning Page which defines the goals.
 
 Release Milestones are defined as follows:
 
