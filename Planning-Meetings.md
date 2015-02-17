@@ -1,6 +1,6 @@
 ### What
 
-Major decisions affecting the Roadmap and/or Project Scope must occur during this meeting. For the sake of openness, decisions made outside of this meeting should be considered only as suggestions. 
+Major decisions affecting the Roadmap and/or Project Scope occur during this meeting. For the sake of openness, decisions made outside of this meeting should be considered only as suggestions. 
 
 The expected outcome of a Planning Meeting is to define the next iteration (sprint) and/or milestone of the project.
 
