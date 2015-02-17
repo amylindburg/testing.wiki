@@ -3,7 +3,7 @@ Major decisions affecting the Roadmap and/or Project Scope occur during these me
 The expected outcome of a Planning Meeting is to define the next iteration (sprint) and/or milestone of the project.
 
 ### Who participates?
-Planning Meetings includes the following interested parties:
+Planning Meetings include the following interested parties:
 
 | Title | Role |
 |---|---|
