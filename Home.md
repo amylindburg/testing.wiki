@@ -1,6 +1,6 @@
 # Swarm Project Planning
 
-The Swarm Project is planned by Maintainers, Contributors, and the Community via an [Open-Source Process](https://github.com/amylindburg/testing/wiki/Open-Source-Planning-Process).
+The Swarm Project is planned by the Community via an [Open-Source Process](https://github.com/amylindburg/testing/wiki/Open-Source-Planning-Process).
 
 ## Release Roadmap
 
