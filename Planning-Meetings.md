@@ -1,10 +1,10 @@
-### What
+### Open Project Planning
 
-Open Project Planning: major decisions affecting the Roadmap and/or Project Scope occur during this meeting. Decisions made outside of this meeting should be considered only as suggestions. 
+Major decisions affecting the Roadmap and/or Project Scope occur during this meeting. Decisions made outside of this meeting should be considered only as suggestions. 
 
 The expected outcome of a Planning Meeting is to define the next iteration (sprint) and/or milestone of the project.
 
-### Who
+### Who participates?
 This meeting includes the following interested parties:
 
 | Title | Role |
@@ -16,5 +16,5 @@ Maintainers of other Docker subsystems (Engine, Distribution, …) are welcome t
 
 
 
-### When
+### How do I join the meeting?
 Currently, Swarm Planning is a fortnightly meeting taking place on Mondays.
