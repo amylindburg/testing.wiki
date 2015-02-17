@@ -1,7 +1,7 @@
 ### Goal
 A lightweight, community-driven process that emphasizes openness and ensures that contributors are an integral part of the process.
 
-### Who
+### Terminology
 
 | Title | Role |
 |---|---|
