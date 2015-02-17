@@ -2,7 +2,7 @@
 
 Major decisions affecting the Roadmap and/or Project Scope must occur during this meeting. For the sake of openness, decisions made outside of this meeting should be considered as suggestions. 
 
-The expected outcome of a planning meeting is to define the next iteration (sprint) or next milestone of the project.
+The expected outcome of a Planning Meeting is to define the next iteration (sprint) and/or milestone of the project.
 
 ### Who
 The meeting includes all interested parties:
