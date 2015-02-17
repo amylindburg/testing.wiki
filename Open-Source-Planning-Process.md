@@ -10,7 +10,7 @@ A lightweight, community-driven process that emphasizes openness and ensures tha
 | Community | Every user is part of the community. |
 
 ### Planning Meetings
-Major decisions affecting the Roadmap and/or Project Scope occur during these meetings; see [Planning Meetings](https://github.com/amylindburg/testing/wiki/Planning-Meetings)
+Major decisions affecting the Roadmap and/or Project Scope occur during these bi-weekly meetings which are open to Contributors; see [Planning Meetings](https://github.com/amylindburg/testing/wiki/Planning-Meetings)
 
 ### Weekly Report
 
