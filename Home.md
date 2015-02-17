@@ -1,4 +1,4 @@
-# Release Planning
+# Project Planning
 
 
 ![](https://github.com/amylindburg/testing/blob/master/swarm_graphic.png)
