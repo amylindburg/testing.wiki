@@ -1,6 +1,6 @@
 # Project Planning
 
-Swarm releases are planned by Maintainers, Contributors, and the Community as described in our [Open-Source Process](https://github.com/amylindburg/testing/wiki/Open-Source-Process).
+Swarm releases are planned by Maintainers, Contributors, and the Community via our [Open-Source Process](https://github.com/amylindburg/testing/wiki/Open-Source-Process).
 
 ### Release Roadmap
 
