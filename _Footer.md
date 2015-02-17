@@ -1,1 +1,1 @@
-| [Release Roadmap](https://github.com/amylindburg/testing/wiki) | Open Source Process |
+| [Release Roadmap](https://github.com/amylindburg/testing/wiki) | [Open Source Process](https://github.com/amylindburg/testing/wiki/Open-Source-Process) |
