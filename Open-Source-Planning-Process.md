@@ -22,9 +22,9 @@ A summary of the progress accomplished during the past week. This report is avai
 The Roadmap gets delivered progressively via Releases, which are defined by using GitHub Milestones. Each Release has a corresponding Release Planning Page, which contains the scope of the Release and defines the features, architectural issues, and issues that are to be addressed.
 
 The process around milestones is as follows:
-Proposals and issues can be opened by anyone and every member of the community is welcome to participate in the discussion by providing feedback or offering counter-proposals.
-Maintainers are responsible for triaging the community backlog and organizing into milestones.
-Milestones are then presented during the Swarm Planning Meeting where contributors and other maintainers get to provide their input. Items might be moved to different milestones or discarded altogether based on the outcome of the meeting.
+* Proposals and issues can be opened by anyone and every member of the community is welcome to participate in the discussion by providing feedback or offering counter-proposals.
+* Maintainers are responsible for triaging the community backlog and organizing into milestones.
+* Milestones are then presented during the Swarm Planning Meeting where contributors and other maintainers get to provide their input. Items might be moved to different milestones or discarded altogether based on the outcome of the meeting.
 
 ### Releases
 
