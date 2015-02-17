@@ -12,10 +12,11 @@ A lightweight process that emphasizes openness and ensures that the Community is
 ### Open Roadmap
 The Swarm Roadmap is publicly exposed for anyone to see. Maintainers propose the Roadmap, and it gets discussed and refined in Planning Meetings.
 
+### Contributing 
+Proposals and issues can be opened by anyone and every member of the community is welcome to participate in the discussion by providing feedback or offering counter-proposals.
+
 ### Release Milestones
 The Roadmap gets delivered progressively via Releases, which are designated by GitHub Milestones. 
-
-Proposals and issues can be opened by anyone and every member of the community is welcome to participate in the discussion by providing feedback or offering counter-proposals.
 
 The process around defining Release Milestones is as follows:
 * Maintainers are responsible for triaging the community backlog and organizing into milestones.
