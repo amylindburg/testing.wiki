@@ -8,6 +8,6 @@
 |------------|--------|----|
 | Alpha      | [0.0.1](/amylindburg/testing/wiki/0.0.1-"alpha")  | 12/04/2014 |
 | Beta       | [0.1.0](/amylindburg/testing/wiki/0.1.0-"beta") | 02/17/2015 |
-| Beta       | [0.2.0](/docker/swarm/wiki/0.2.0-"beta") | TBD |
+| Beta       | [0.2.0](/docker/swarm/wiki/0.2.0-"beta") | 3/31/15 |
 
 
