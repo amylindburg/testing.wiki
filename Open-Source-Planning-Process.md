@@ -1,5 +1,5 @@
 ### Goal
-A lightweight, community-driven process that emphasizes openness and ensures that contributors are an integral part of the process.
+A lightweight process that emphasizes openness and ensures that the Community is an integral part of the Project Planning process.
 
 ### Terminology
 
