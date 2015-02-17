@@ -1,1 +1,1 @@
-| Roadmap | Meetings | Weekly Report |
+| Releases | Open Source Process |
