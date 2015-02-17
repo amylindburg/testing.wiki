@@ -7,7 +7,7 @@ The expected outcome of a Planning Meeting is to define the next iteration (spri
 ### Who
 This meeting includes the following interested parties:
 
-| Title | Description |
+| Title | Role |
 |---|---|
 | Maintainers | drive the meeting. |
 | Contributors | are invited to provide feedback, offer advice and make propositions. |
