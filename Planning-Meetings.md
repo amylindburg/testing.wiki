@@ -12,6 +12,13 @@ Planning Meetings include the following interested parties:
 
 Maintainers of other Docker subsystems (Engine, Distribution, …) are welcome to attend the meeting on an optional basis unless their presence is explicitly requested. This may be the case if the focus of the meeting is the interaction of such subsystem with Swarm.
 
+### How do Release Milestones get defined?
+Milestones are defined as follows:
+
+1. Maintainers triage the Community backlog and organize the Milestones
+2. Milestones get reviewed during Planning Meetings where Contributors and other Maintainers have the opportunity to provide their feedback. 
+
+Items might be moved to different Milestones or discarded altogether based on the outcome of the meeting.
 
 
 ### How do I join the meeting?
