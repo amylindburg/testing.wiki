@@ -1,5 +1,7 @@
+### What
 Every major decision affecting the roadmap and scope of the project must occur during this meeting.
 
+### Who
 The meeting includes all interested parties:
 
 | Title | Description |
@@ -13,4 +15,5 @@ For the sake of openness, decisions made outside this meeting should not be cons
 
 The expected outcome of a planning meeting is to define the next iteration (sprint) or next milestone of the project.
 
+### When
 Currently, Swarm Planning is a fortnightly meeting taking place on Mondays.
