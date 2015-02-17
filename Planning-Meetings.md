@@ -1,7 +1,7 @@
 ### What
-Every major decision affecting the roadmap and scope of the project occurs during this meeting.
+Every major decision affecting the Roadmap and/or Project Scope occurs during this meeting.
 
-For the sake of openness, decisions made outside this meeting should not be considered authoritative but merely suggestions as the community must be included in the decision-making process.
+As the Community must be included in the decision-making process, decisions made outside of this meeting should be considered only as suggestions 
 
 The expected outcome of a planning meeting is to define the next iteration (sprint) or next milestone of the project.
 
