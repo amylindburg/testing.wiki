@@ -18,13 +18,6 @@ Proposals and issues can be opened by anyone; every member of the Community is w
 ### Release Milestones
 The Roadmap gets delivered progressively via Releases, which are designated by GitHub Milestones. Every Release Milestone has a corresponding [Release Planning](https://github.com/amylindburg/testing/wiki/Release-Planning) Page which defines the goals of the Release.
 
-Milestones are defined as follows:
-
-1. Maintainers triage the Community backlog and organize the Milestones
-2. Milestones get reviewed during Planning Meetings where Contributors and other Maintainers have the opportunity to provide their feedback. 
-
-Items might be moved to different Milestones or discarded altogether based on the outcome of the meeting.
-
 
 ### Planning Meetings
 Major decisions affecting the Roadmap and/or Project Scope occur during these bi-weekly meetings, which are open to the Community; see [Planning Meetings](https://github.com/amylindburg/testing/wiki/Planning-Meetings).
