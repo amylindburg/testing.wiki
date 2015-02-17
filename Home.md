@@ -10,5 +10,4 @@
 | Beta       | [0.1.0](/amylindburg/testing/wiki/0.1.0-"beta") | 02/17/2015 |
 | Beta       | [0.2.0](/docker/swarm/wiki/0.2.0-"beta") | TBD |
 
----
 
