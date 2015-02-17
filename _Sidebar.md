@@ -1,7 +1,7 @@
 ### Roadmap
 * [ROADMAP.md](https://github.com/docker/swarm/blob/master/ROADMAP.md)
 
-### Weekly Progress Report Foo
+### Weekly Progress Report
 * _Link to Weekly Report page..._
 
 ### Meetings
