@@ -18,10 +18,8 @@ Major decisions affecting the Roadmap and/or Project Scope occur during these bi
 ### Weekly Report
 A summary of the progress accomplished during the past week. This report is available [on the Wiki](https://github.com/amylindburg/testing/wiki/Weekly-Reports) and (is shared with the community via x).
 
-### Open Roadmap
-The Swarm roadmap is publicly exposed for anyone to see.
-
-The roadmap is composed of milestones. Each milestone contains proposals (features, architecture, …) and issues that need to be addressed, as well as meta information regarding the milestone (version, target release date, scope, …).
+### Releases
+The Roadmap gets delivered progressively via Releases, which are defined by using GitHub Milestones. Each Release has a corresponding Each milestone contains proposals (features, architecture, …) and issues that need to be addressed, as well as meta information regarding the milestone (version, target release date, scope, …).
 
 The process around milestones is as follows:
 Proposals and issues can be opened by anyone and every member of the community is welcome to participate in the discussion by providing feedback or offering counter-proposals.
