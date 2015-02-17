@@ -1,8 +1,6 @@
-#### Roadmap
+#### Resources
 * [ROADMAP.md](https://github.com/docker/swarm/blob/master/ROADMAP.md)
-
-#### Weekly Progress Report
-* _Link to Weekly Report page..._
+* Weekly Progress Report
 
 #### Meetings
 * Goal: Define work in Iteration
