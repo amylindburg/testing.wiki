@@ -14,11 +14,11 @@ Release candidates on the other hand follow a different pattern as issues report
 
 ![](https://github.com/amylindburg/testing/blob/master/swarm_graphic.png)
 
-| Milestone | Version | Date |
-|------------|--------|----|
-| Alpha      | [0.0.1](/amylindburg/testing/wiki/0.0.1-"alpha")  | 12/04/2014 |
-| Beta       | [0.1.0](/amylindburg/testing/wiki/0.1.0-"beta") | 02/17/2015 |
-| Beta       | [0.2.0](https://github.com/amylindburg/testing/wiki/0.2.0-%22beta%22) | 03/31/2015^ |
+| Release Milestone | Date |
+|--------|----|
+| [0.0.1 Alpha](/amylindburg/testing/wiki/0.0.1-"alpha")  | 12/04/2014 |
+| [0.1.0 Beta](/amylindburg/testing/wiki/0.1.0-"beta") | 02/17/2015 |
+| [0.2.0 Beta](https://github.com/amylindburg/testing/wiki/0.2.0-%22beta%22) | 03/31/2015^ |
 
 ^ planned
 
