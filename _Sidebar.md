@@ -1,7 +1,9 @@
-#### Resources
+#### Process
 * [Open Source Planning Process](https://github.com/amylindburg/testing/wiki/Open-Source-Planning-Process)
-* [Project Roadmap](https://github.com/docker/swarm/blob/master/ROADMAP.md)
 * [Planning Meetings](https://github.com/amylindburg/testing/wiki/Planning-Meetings)
+
+#### Resources
+* [Project Roadmap](https://github.com/docker/swarm/blob/master/ROADMAP.md)
 * [Weekly Reports](https://github.com/amylindburg/testing/wiki/Weekly-Reports)
 * Project Pages
   * [0.2.0 Beta](https://github.com/amylindburg/testing/wiki/0.2.0-%22beta%22)
