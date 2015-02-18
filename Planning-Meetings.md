@@ -34,6 +34,10 @@ Currently, Swarm Planning is a fortnightly meeting taking place on Mondays.
 
 ### What's the agenda of the meeting?
 
+Meetings center around the Release Project Page, for example: [0.2.0 Beta](https://github.com/amylindburg/testing/wiki/0.2.0-%22beta%22):
+
 1. Review the Release Goals
-  * Make 
-2. Review 
+  * Update as needed
+  * Ensure that there is a GitHub Issues that represents each major goal
+2. Tracking
+  * Review progress on the Release Waffle board 
