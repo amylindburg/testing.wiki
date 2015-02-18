@@ -24,10 +24,6 @@ Major decisions affecting the Roadmap and/or Project Scope occur during these bi
 ### Weekly Report
 A summary of the progress accomplished during the past week. This report is available [on the Wiki](https://github.com/amylindburg/testing/wiki/Weekly-Reports) and (is shared with the community via x).
 
-
-
-### Releases
-
 ### Effort Coordination
 
 ### Tooling
