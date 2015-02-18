@@ -20,7 +20,8 @@ Since minor versions are meant to address critical bug and security fixes, by de
 
 Release candidates on the other hand follow a different pattern as issues reported by the community will dictate how often new candidates need to be pushed.
 
-### How does the content of Release Milestones get defined?
+### How does the content of a Release Milestone get defined?
+
 Milestones are defined as follows:
 
 1. Maintainers triage the Community backlog and organize the Milestones
@@ -28,6 +29,7 @@ Milestones are defined as follows:
 
 Items might be moved to different Milestones or discarded altogether based on the outcome of the meeting.
 
-
 ### How do I join the meeting?
 Currently, Swarm Planning is a fortnightly meeting taking place on Mondays.
+
+### What's the agenda of the meeting?
