@@ -1,5 +1,3 @@
-## Swarm Project Planning
-
 The Swarm Project is planned by the Community via an [Open-Source Planning Process](https://github.com/amylindburg/testing/wiki/Open-Source-Planning-Process).
 
 ## Release Roadmap
