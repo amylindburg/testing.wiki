@@ -33,3 +33,7 @@ Items might be moved to different Milestones or discarded altogether based on th
 Currently, Swarm Planning is a fortnightly meeting taking place on Mondays.
 
 ### What's the agenda of the meeting?
+
+1. Review the Release Goals
+  * Make 
+2. Review 
