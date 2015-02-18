@@ -1,4 +1,5 @@
 #### Resources
+* [Open Source Planning Process]()
 * [Project Roadmap](https://github.com/docker/swarm/blob/master/ROADMAP.md)
 * [Planning Meetings](https://github.com/amylindburg/testing/wiki/Planning-Meetings)
 * [Weekly Reports](https://github.com/amylindburg/testing/wiki/Weekly-Reports)
