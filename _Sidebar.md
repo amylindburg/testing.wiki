@@ -3,7 +3,9 @@
 * [Planning Meetings](https://github.com/amylindburg/testing/wiki/Planning-Meetings)
 * [Weekly Reports](https://github.com/amylindburg/testing/wiki/Weekly-Reports)
 * Project Pages
-  * [0.2.0 Beta]()
+  * [0.2.0 Beta](https://github.com/amylindburg/testing/wiki/0.2.0-%22beta%22)
+  * [0.1.0]()
+  * [0.0.1]()
 
 
 
