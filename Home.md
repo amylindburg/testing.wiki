@@ -4,7 +4,7 @@ The Swarm Project is planned by the Community via an [Open-Source Planning Proce
 
 ## Release Roadmap
 
-The Project Roadmap is delivered progressively via Releases; content of each Release Milestone is discussed in Planning Meetings which are open to the Community.
+The [Project Roadmap]() is delivered progressively via Releases; content of each Release Milestone is discussed in [Planning Meetings]() which are open to the Community.
 
 ![](https://github.com/amylindburg/testing/blob/master/swarm_graphic.png)
 
