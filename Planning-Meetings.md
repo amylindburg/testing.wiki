@@ -29,9 +29,6 @@ Milestones are defined as follows:
 
 Items might be moved to different Milestones or discarded altogether based on the outcome of the meeting.
 
-### How do I join the meeting?
-Currently, Swarm Planning is a fortnightly meeting taking place on Mondays.
-
 ### What's the agenda of the meeting?
 
 Meetings center around the Release Project Page, for example: [0.2.0 Beta](https://github.com/amylindburg/testing/wiki/0.2.0-%22beta%22):
@@ -41,3 +38,6 @@ Meetings center around the Release Project Page, for example: [0.2.0 Beta](https
   * Ensure that there is a GitHub Issues that represents each major goal
 2. Tracking
   * Review progress on the Release Waffle board 
+
+### How do I join the meeting?
+Currently, Swarm Planning is a fortnightly meeting taking place on Mondays.
