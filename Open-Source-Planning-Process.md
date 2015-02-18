@@ -16,7 +16,7 @@ The Swarm Roadmap is publicly exposed for anyone to see. Maintainers propose the
 Proposals and issues can be opened by anyone; every member of the Community is welcome to participate in the discussion by providing feedback and/or offering counter-proposals. See [CONTRIBUTING.md](https://github.com/docker/swarm/blob/master/CONTRIBUTING.md).
 
 ### Release Milestones
-The Roadmap gets delivered progressively via Releases, which are designated by GitHub Milestones. Every Release Milestone has a corresponding [Release Page](https://github.com/amylindburg/testing/wiki) which defines the goals of the Release and identifies the work-in-progress.
+The Roadmap gets delivered progressively via Releases, which are designated by GitHub Milestones. Every Release Milestone has a corresponding [Project Page](https://github.com/amylindburg/testing/wiki) which defines the goals of the Release and identifies the work-in-progress.
 
 ### Planning Meetings
 Major decisions affecting the Roadmap and/or Project Scope occur during these bi-weekly meetings, which are open to the Community; see [Planning Meetings](https://github.com/amylindburg/testing/wiki/Planning-Meetings).
