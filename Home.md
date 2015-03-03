@@ -10,7 +10,7 @@ The [Project Roadmap](https://github.com/docker/swarm/blob/master/ROADMAP.md) is
 |--------|----|
 | [0.0.1 Alpha](/amylindburg/testing/wiki/0.0.1-"alpha")  | 12/04/2014 |
 | [0.1.0 Beta](/amylindburg/testing/wiki/0.1.0-"beta") | 02/17/2015 |
-| [0.2.0 Beta](https://github.com/amylindburg/testing/wiki/0.2.0-%22beta%22) | 03/31/2015^ |
+| [0.2.0 Beta](https://github.com/amylindburg/testing/wiki/0.2.0-%22beta%22) | 04/07/2015^ |
 
 ^ planned
 
