@@ -4,7 +4,6 @@ The **Swarm Project** is planned by the Community via an [Open-Source Planning P
 
 The [Project Roadmap](https://github.com/docker/swarm/blob/master/ROADMAP.md) is delivered progressively via Releases; content of each Release Milestone is discussed in [Planning Meetings](https://github.com/amylindburg/testing/wiki/Planning-Meetings) which are open to the Community.
 
-![](https://github.com/amylindburg/testing/blob/master/swarm_graphic.png)
 
 | Release Milestone | Date |
 |--------|----|
