@@ -22,4 +22,4 @@ The Roadmap gets delivered progressively via Releases, which are designated by G
 Major decisions affecting the Roadmap and/or Project Scope occur during these fortnightly meetings, which are open to the Community; see [Sprint Meetings](https://github.com/amylindburg/testing/wiki/Planning-Meetings).
 
 ### Progress Reports
-A summary of the recent progress. This report is available [on the Wiki](https://github.com/amylindburg/testing/wiki/Weekly-Reports) and (is shared with the community via x).
+A summary of the recent progress. This report is available [on the Wiki](https://github.com/amylindburg/testing/wiki/Weekly-Reports) and is shared on the mailing list [docker-dev](https://groups.google.com/forum/#!forum/docker-dev). 
