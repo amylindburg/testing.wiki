@@ -18,8 +18,6 @@ Proposals and issues can be opened by anyone; every member of the Community is w
 ### Release Milestones
 The Roadmap gets delivered progressively via Releases, which are designated by GitHub Milestones. Every Release Milestone has a corresponding [Project Page](https://github.com/amylindburg/testing/wiki/0.2.0-%22beta%22) which defines the goals of the Release and identifies the work-in-progress.
 
-Major-version Releases will be coordinated with Docker; minor-version Releases (which are meant to address critical bug and/or security fixes) will not be coordinated with Docker.
-
 ### Planning Meetings
 Major decisions affecting the Roadmap and/or Project Scope occur during these bi-weekly meetings, which are open to the Community; see [Planning Meetings](https://github.com/amylindburg/testing/wiki/Planning-Meetings).
 
