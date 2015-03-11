@@ -33,4 +33,4 @@ Meetings center around the Release Project Page, for example: [0.2.0 Beta](https
   * Review progress on the Release Waffle board 
 
 ### How do I join the meeting?
-Currently, Swarm Planning is a fortnightly meeting taking place on Mondays.
+Meetings are open to Maintainers and Contributors (as defined by...); 
