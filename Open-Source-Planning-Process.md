@@ -19,7 +19,7 @@ Proposals and issues can be opened by anyone; every member of the Community is w
 The Roadmap gets delivered progressively via Releases, which are designated by GitHub Milestones. Every Release Milestone has a corresponding [Project Page](https://github.com/amylindburg/testing/wiki/0.2.0-%22beta%22) which defines the goals of the Release and identifies the work-in-progress.
 
 ### Sprint Meetings
-Major decisions affecting the Roadmap and/or Project Scope occur during these fortnightly meetings, which are open to the Community; see [Planning Meetings](https://github.com/amylindburg/testing/wiki/Planning-Meetings).
+Major decisions affecting the Roadmap and/or Project Scope occur during these fortnightly meetings, which are open to the Community; see [Sprint Meetings](https://github.com/amylindburg/testing/wiki/Planning-Meetings).
 
 ### Weekly Report
 A summary of the progress accomplished during the past week. This report is available [on the Wiki](https://github.com/amylindburg/testing/wiki/Weekly-Reports) and (is shared with the community via x).
