@@ -16,7 +16,8 @@ Maintainers of other Docker subsystems (Engine, Distribution, …) are welcome t
 
 Milestones are defined as follows:
 
-1. Maintainers triage the Community backlog and organize the Milestones
+1. Maintainers review the Roadmap and decide which items to focus on for the milestone. Placeholder GitHub issues are created to identify these goals.
+2. Maintainers also triage the Community backlog and organize the Milestones
 2. Milestones get reviewed during Planning Meetings where Contributors and other Maintainers have the opportunity to provide their feedback. 
 
 Items might be moved to different Milestones or discarded altogether based on the outcome of the meeting.
