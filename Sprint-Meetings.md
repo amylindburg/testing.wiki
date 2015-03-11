@@ -33,4 +33,4 @@ Meetings center around the Release Project Page, for example: [0.2.0 Beta](https
   * Review progress on the Release Waffle board 
 
 ### How do I join the meeting?
-Meetings are open to Maintainers and Contributors (as defined by...); 
+Meetings are open to Maintainers and Major Contributors. If you feel like you have made...
