@@ -8,7 +8,7 @@ Sprint Meetings include the following interested parties:
 | Title | Role |
 |---|---|
 | Maintainers | drive the meeting |
-| Contributors | provide feedback, offer advice, and make propositions |
+| Contributors | provide feedback, offer advice, and make proposals |
 
 Maintainers of other Docker subsystems (Engine, Distribution, …) are welcome to attend the meeting on an optional basis unless their presence is explicitly requested. This may be the case if the focus of the meeting is the interaction of such subsystem with Swarm.
 
