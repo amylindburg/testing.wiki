@@ -21,5 +21,5 @@ The Roadmap gets delivered progressively via Releases, which are designated by G
 ### Sprint Meetings
 Major decisions affecting the Roadmap and/or Project Scope occur during these fortnightly meetings, which are open to the Community; see [Sprint Meetings](https://github.com/amylindburg/testing/wiki/Planning-Meetings).
 
-### Weekly Report
+### Progress Reports
 A summary of the progress accomplished during the past week. This report is available [on the Wiki](https://github.com/amylindburg/testing/wiki/Weekly-Reports) and (is shared with the community via x).
