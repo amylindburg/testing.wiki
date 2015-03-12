@@ -1,4 +1,4 @@
-## Project Planning
+## Swarm Project Planning
 
 The **Swarm Project** is planned via an [Open-Source Planning Process](https://github.com/amylindburg/testing/wiki/Open-Source-Planning-Process).
 
