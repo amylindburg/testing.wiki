@@ -6,7 +6,7 @@
 
 #### Process
 * [Open Source Planning Process](https://github.com/amylindburg/testing/wiki/Open-Source-Planning-Process)
-* [Sprint Meeting Protocol](https://github.com/amylindburg/testing/wiki/Sprint-Meeting-Protocol)
+* [Sprint Meetings](https://github.com/amylindburg/testing/wiki/Sprint-Meetings)
 
 
 
