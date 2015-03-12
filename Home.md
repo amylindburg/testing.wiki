@@ -1,6 +1,6 @@
 ## Swarm Project Planning
 
-The **Swarm Project** uses an [Open-Source Planning Process](https://github.com/amylindburg/testing/wiki/Open-Source-Planning-Process) to ensure the the Community is an integral part of the planning process.
+The **Swarm Project** uses an [Open-Source Planning Process](https://github.com/amylindburg/testing/wiki/Open-Source-Planning-Process) to define the Swarm Roadmap and Release Milestones.
 
 * The [Swarm Roadmap](https://github.com/docker/swarm/blob/master/ROADMAP.md) is delivered progressively via [Milestones](https://github.com/docker/swarm/milestones)
 * Milestones are defined in [Sprint Meetings](https://github.com/amylindburg/testing/wiki/Planning-Meetings).
