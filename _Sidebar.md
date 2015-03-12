@@ -9,7 +9,7 @@
 
 
 #### Project Pages
-* [0.2.0 Milestone](https://github.com/amylindburg/testing/wiki/0.2.0-%22beta%22)
+* [0.2.0 Milestone](https://github.com/amylindburg/testing/wiki/0.2.0-Milestone-Project-Page)
 
 
 
