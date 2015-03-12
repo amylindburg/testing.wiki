@@ -1,9 +1,6 @@
 #### Resources
 * [ROADMAP.md](https://github.com/docker/swarm/blob/master/ROADMAP.md)
-* [Release Roadmap](https://github.com/amylindburg/testing/wiki)
 * [Progress Reports](https://github.com/amylindburg/testing/wiki/Weekly-Reports)
-
-#### Process
 * [Open Source Planning Process](https://github.com/amylindburg/testing/wiki/Open-Source-Planning-Process)
 * [Sprint Meeting Protocol](https://github.com/amylindburg/testing/wiki/Sprint-Meeting-Protocol)
 
