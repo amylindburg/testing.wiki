@@ -2,7 +2,7 @@
 
 * The **Swarm Project** is planned by the Community via an [Open-Source Planning Process](https://github.com/amylindburg/testing/wiki/Open-Source-Planning-Process).
 * The [Swarm Roadmap](https://github.com/docker/swarm/blob/master/ROADMAP.md) is delivered progressively via [Release Milestones](https://github.com/docker/swarm/milestones)
-* [Sprint Meetings](https://github.com/amylindburg/testing/wiki/Planning-Meetings) which are open to the Community.
+* [Sprint Meetings](https://github.com/amylindburg/testing/wiki/Planning-Meetings) are used to define the current work.
 
 
 | Milestone | Date |
