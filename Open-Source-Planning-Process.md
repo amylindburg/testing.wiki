@@ -9,8 +9,9 @@ A lightweight process that emphasizes openness and ensures that the Community is
 * **Major Contributors --** Those who make significant contributions, partners, and major users.
 * **Community --** Every user is part of the community.
 
-| Project Page | Target Date |
-| [0.2.0 Milestone](https://github.com/amylindburg/testing/wiki/0.2.0-Milestone-Project-Page) | 04/07/2015 |
+| Role | Definition |
+|-----------|------|
+| Maintainers | Maintainers lead the project. Their duties include enforcing the vision of the project, reviewing and integrating contributions and proposing a roadmap. |
 
 ### Open Roadmap
 The Swarm Roadmap is publicly exposed for anyone to see. Maintainers propose the Roadmap, and it gets discussed and refined in Sprint Meetings.
