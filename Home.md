@@ -2,7 +2,7 @@
 
 The **Swarm Project** uses an [Open-Source Planning Process](https://github.com/amylindburg/testing/wiki/Open-Source-Planning-Process) to define the [Swarm Roadmap](https://github.com/docker/swarm/blob/master/ROADMAP.md) and the content of each [Milestone](https://github.com/docker/swarm/milestones).
 
-Project Pages define the goals of each Milestone and identify planned and current work.
+Project Pages define the goals of each Milestone and identify current progress.
 
 | Milestone | Project Page | Date |
 |--------|----|----|
