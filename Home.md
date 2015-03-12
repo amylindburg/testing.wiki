@@ -4,8 +4,8 @@ The **Swarm Project** uses an [Open-Source Planning Process](https://github.com/
 
 Project Pages define the goals of each Milestone and identify current progress.
 
-| Milestone | Project Page | Date |
-|--------|----|----|
+| Milestone | Date |
+|-----------|------|
 | [0.2.0](https://github.com/docker/swarm/milestones/0.2.0) |  | 04/07/2015 |
 
 
