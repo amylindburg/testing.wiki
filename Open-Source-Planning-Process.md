@@ -12,7 +12,7 @@ A lightweight process that emphasizes openness and ensures that the Community is
 | **Community** | Every user is part of the community. |
 
 ### Open Roadmap
-The [Swarm Roadmap](https://github.com/docker/swarm/blob/master/ROADMAP.md) is publicly exposed. Maintainers propose the Roadmap, and it gets discussed and refined in Sprint Meetings.
+The [Swarm Roadmap](https://github.com/docker/swarm/blob/master/ROADMAP.md) is publicly exposed. Maintainers propose the Roadmap; it gets discussed and refined in [Sprint Meetings](https://github.com/amylindburg/testing/wiki/Sprint-Meetings).
 
 ### Contributing to the Roadmap
 Proposals and issues can be opened by anyone; every member of the Community is welcome to participate in the discussion by providing feedback and/or offering counter-proposals. See [CONTRIBUTING.md](https://github.com/docker/swarm/blob/master/CONTRIBUTING.md).
