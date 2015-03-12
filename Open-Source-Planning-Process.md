@@ -18,7 +18,7 @@ The [Swarm Roadmap](https://github.com/docker/swarm/blob/master/ROADMAP.md) is p
 Proposals and issues can be opened by anyone; every member of the Community is welcome to participate in the discussion by providing feedback and/or offering counter-proposals. See [CONTRIBUTING.md](https://github.com/docker/swarm/blob/master/CONTRIBUTING.md).
 
 ### Release Milestones
-The Roadmap gets delivered progressively via Releases, which are designated by GitHub Milestones. Every Release Milestone has a corresponding [Project Page](https://github.com/amylindburg/testing/wiki/0.2.0-%22beta%22) which defines the goals of the Release and identifies the work-in-progress.
+The Roadmap gets delivered progressively via Releases, which are designated by GitHub Milestones. Every Release Milestone has a corresponding [Project Page](https://github.com/amylindburg/testing/wiki) which defines the goals of the Release and identifies the work-in-progress.
 
 ### Sprint Meetings
 Major decisions affecting the Roadmap and/or Project Scope occur during these fortnightly meetings, which are open to the Community; see [Sprint Meetings](https://github.com/amylindburg/testing/wiki/Planning-Meetings).
