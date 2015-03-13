@@ -28,8 +28,8 @@ Meetings center around [Project Pages](https://github.com/amylindburg/testing/wi
 1. Review the Release Goals
   * Update as needed
   * Ensure that there is a GitHub Issue to represent each major goal
-2. Tracking
-  * Review progress on the Release Waffle board 
+2. Review Progress
+  * Progress is tracked using the Swarm Waffle Board 
 
 ### How do I join the meeting?
 Meetings are open to Maintainers and Major Contributors. If you feel like you have made...
