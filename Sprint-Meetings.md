@@ -23,11 +23,11 @@ Items might be moved to different Milestones or discarded altogether based on th
 
 ### What's the agenda of the meeting?
 
-Meetings center around [Project Pages](https://github.com/amylindburg/testing/wiki), which contain the goals for the Release Milestone.
+Meetings center around [Project Pages](https://github.com/amylindburg/testing/wiki), and follow this agenda:
 
 1. Review the Release Goals
   * Update as needed
-  * Ensure that there is a GitHub Issues that represents each major goal
+  * Ensure that there is a GitHub Issue to represent each major goal
 2. Tracking
   * Review progress on the Release Waffle board 
 
