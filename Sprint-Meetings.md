@@ -2,16 +2,18 @@ Major decisions affecting the [Swarm Roadmap](https://github.com/docker/swarm/bl
 
 The expected outcome of a Sprint Meeting is to review (or define) the next Release Milestone and organize work for the 2-week Sprint.
 
-### Terminology
-
-| Title | Definition |
+### Who participates?
+Maintainers Contributors are those users who have demonstrated significant interest in the project (i.e., via substantial code contributions or major usage) and Partners.
+| Title | Role |
 |-----------|------|
-| **Maintainers** | Maintainers lead the project and drive the Sprint meetings. Their duties include proposing a roadmap, reviewing and integrating contributions, and maintaining the vision of the project. |
-| **Contributors** | Contributors are those users who have demonstrated significant interest in the project (i.e., via substantial code contributions or major usage) and Partners. |
-| **Community** | Every user is part of the community. |
+| **Maintainers** | Maintainers drive the Sprint meetings. |
+| **Contributors** | Contributors provide feedback, offer advice, and make proposals. |
+
 
 ### Who participates?
-Maintainers and Contributors (as defined by those who have demonstrated significant interest in the project via substantial code contributions or major usage) and Partners.
+Maintainers and Contributors. 
+
+_Contributors are defined as those who have demonstrated significant interest in the project via substantial code contributions or major usage, and Partners._
 
 | Title | Role |
 |---|---|
