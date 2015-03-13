@@ -21,7 +21,7 @@ Proposals and issues can be opened by anyone: every member of the Community is w
 The Roadmap gets delivered progressively via Releases, which are designated by GitHub Milestones. Each Milestone has a corresponding [Project Page](https://github.com/amylindburg/testing/wiki) which defines the goals of the Release and identifies work-in-progress.
 
 ### Sprint Meetings
-Major decisions affecting the Roadmap are discussed during fortnightly [Sprint Meetings](https://github.com/amylindburg/testing/wiki/Sprint-Meetings), which are open to Maintainers and Contributors, as defined in the .
+Major decisions affecting the Roadmap are discussed during fortnightly [Sprint Meetings](https://github.com/amylindburg/testing/wiki/Sprint-Meetings), which are open to Maintainers and Contributors, as defined above.
 
 ### Progress Reports
 A summary of the recent progress. This report is available [on the Wiki](https://github.com/amylindburg/testing/wiki/Weekly-Reports) and is shared on the mailing list [docker-dev](https://groups.google.com/forum/#!forum/docker-dev). 
