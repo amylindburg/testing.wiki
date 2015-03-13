@@ -15,7 +15,7 @@ Maintainers of other Docker subsystems (i.e., Engine, Distribution, …) are wel
 
 ### How does the content of a Milestone get defined?
 
-1. Maintainers review the Roadmap and decide which items to focus on for the milestone. If no GitHub issues exist, placeholder issues are created to identify these items.
+1. Maintainers review the Roadmap and decide which items to focus on for the milestone. These are recorded as "Release Goals" on the Project Page. If no GitHub issues exist, placeholder issues are created to identify these items.
 2. Maintainers triage the Community backlog to identify issues that correspond to the Release Goals.
 2. Milestones get reviewed during Sprint Meetings where Contributors and other Maintainers have the opportunity to provide their feedback. 
 
