@@ -24,4 +24,4 @@ The Roadmap gets delivered progressively via Releases, which are designated by G
 Major decisions affecting the Roadmap are discussed during fortnightly [Sprint Meetings](https://github.com/amylindburg/testing/wiki/Sprint-Meetings), which are open to Maintainers and Contributors (as defined under **Terminology**, above).
 
 ### Progress Reports
-Published by Maintainers, these reports provide summaries of recent progress. This report is available [on the Wiki](https://github.com/amylindburg/testing/wiki/Weekly-Reports) and is shared on the mailing list [docker-dev](https://groups.google.com/forum/#!forum/docker-dev). 
+Published by Maintainers, [Progress Reports](https://github.com/amylindburg/testing/wiki/Progress-Reports) provide summaries of recent progress. This report is also shared on the mailing list [docker-dev](https://groups.google.com/forum/#!forum/docker-dev). 
