@@ -29,7 +29,7 @@ Meetings center around [Project Pages](https://github.com/amylindburg/testing/wi
   * Update as needed
   * Ensure that there is a GitHub Issue to represent each major goal
 2. Review Progress
-  * Progress is tracked using the Swarm Waffle Board 
+  * Progress is tracked using the Swarm Waffle Board, filtered by Milestone.
 
 ### How do I join the meeting?
 Meetings are open to Maintainers and Major Contributors. If you feel like you have made...
