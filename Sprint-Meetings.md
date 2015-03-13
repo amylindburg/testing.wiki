@@ -25,7 +25,7 @@ Items might be moved to different Milestones or discarded altogether based on th
 
 Meetings center around [Project Pages](https://github.com/amylindburg/testing/wiki), and follow this agenda:
 
-1. Review the Release Goals
+1. Review Release Goals
   * Update as needed
   * Ensure that there is a GitHub Issue to represent each major goal
 2. Review Progress
