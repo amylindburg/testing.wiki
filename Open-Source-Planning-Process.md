@@ -15,7 +15,7 @@ Proposals and issues can be opened by anyone: every member of the Community is w
 The [Roadmap](https://github.com/docker/swarm/blob/master/ROADMAP.md) gets delivered progressively via Releases, which are designated by GitHub [Milestones](https://github.com/docker/swarm/milestones). Each Milestone has a corresponding [Project Page](https://github.com/amylindburg/testing/wiki) which defines the goals of the Release and identifies work-in-progress.
 
 ### Sprint Meetings
-Major decisions affecting the [Roadmap](https://github.com/docker/swarm/blob/master/ROADMAP.md) are discussed during fortnightly [Sprint Meetings](https://github.com/amylindburg/testing/wiki/Sprint-Meetings), which are open to Maintainers and Contributors (as defined under **Terminology**, above).
+Major decisions affecting the [Roadmap](https://github.com/docker/swarm/blob/master/ROADMAP.md) are discussed during fortnightly [Sprint Meetings](https://github.com/amylindburg/testing/wiki/Sprint-Meetings).
 
 ### Progress Reports
 Published by Maintainers, [Progress Reports](https://github.com/amylindburg/testing/wiki/Progress-Reports) provide summaries of recent progress. This report is also shared on the mailing list [docker-dev](https://groups.google.com/forum/#!forum/docker-dev). 
