@@ -2,7 +2,8 @@
 A lightweight process that emphasizes openness and ensures that the Community is an integral part of Project Planning.
 
 
-
+### The Role of Maintainers
+Maintainers lead the project. Their duties include proposing the roadmap, reviewing and integrating contributions, and maintaining the vision of the project. 
 
 
 ### Open Roadmap
