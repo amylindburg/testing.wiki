@@ -8,7 +8,7 @@ A lightweight process that emphasizes openness and ensures that the Community is
 | Role | Definition |
 |-----------|------|
 | **Maintainers** | Maintainers lead the project. Their duties include proposing a roadmap, reviewing and integrating contributions, and maintaining the vision of the project. |
-| **Contributors** | Contributors are those users who have demonstrated significant interest in the project. These are major users, partners, and those who have made substantial code contributions. |
+| **Contributors** | Contributors are those users who have demonstrated significant interest in the project, i.e., major users, partners, and those who have made substantial code contributions. |
 | **Community** | Every user is part of the community. |
 
 ### Open Roadmap
