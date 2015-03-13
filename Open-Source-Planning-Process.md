@@ -3,13 +3,7 @@ A lightweight process that emphasizes openness and ensures that the Community is
 
 
 
-### Terminology
 
-| Title | Definition |
-|-----------|------|
-| **Maintainers** | Maintainers lead the project. Their duties include proposing a roadmap, reviewing and integrating contributions, and maintaining the vision of the project. |
-| **Contributors** | Contributors are those users who have demonstrated significant interest in the project (i.e., via substantial code contributions or major usage) and Partners. |
-| **Community** | Every user is part of the community. |
 
 ### Open Roadmap
 The [Swarm Roadmap](https://github.com/docker/swarm/blob/master/ROADMAP.md) is publicly exposed. While Maintainers propose the Roadmap, it gets discussed and refined in [Sprint Meetings](https://github.com/amylindburg/testing/wiki/Sprint-Meetings).
