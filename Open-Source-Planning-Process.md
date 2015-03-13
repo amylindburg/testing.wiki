@@ -1,5 +1,5 @@
 ### Goal
-A lightweight process that emphasizes openness and ensures that the Community is an integral part of Project Planning.
+A lightweight process that emphasizes openness and ensures that the Community is an integral part of Project Planning. Every user is part of the Community.
 
 
 ### The Role of Maintainers
