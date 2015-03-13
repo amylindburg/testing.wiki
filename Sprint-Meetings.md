@@ -3,7 +3,7 @@ Major decisions affecting the [Swarm Roadmap](https://github.com/docker/swarm/bl
 The expected outcome of a Sprint Meeting is to review (or define) the next Release Milestone and organize work for the 2-week Sprint.
 
 ### Who participates?
-Sprint Meetings include the following interested parties:
+Maintainers and Contributors (as defined by those who have demonstrated significant interest in the project via substantial code contributions or major usage) and Partners.
 
 | Title | Role |
 |---|---|
