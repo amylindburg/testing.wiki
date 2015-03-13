@@ -1,6 +1,6 @@
 Major decisions affecting the [Swarm Roadmap](https://github.com/docker/swarm/blob/master/ROADMAP.md) are discussed during these fortnightly meetings.
 
-The expected outcome of a Sprint Meeting is to review (or define) the next Release Milestone and organize work for the 2-week Sprint.
+The expected outcome of a Sprint Meeting is to review (or define) the next Milestone and organize work for the 2-week Sprint.
 
 ### Who participates?
 
@@ -13,7 +13,7 @@ Contributors are defined as those who have demonstrated significant interest in 
 
 Maintainers of other Docker subsystems (i.e., Engine, Distribution, …) are welcome to attend Swarm Sprint Meetings.
 
-### How does the content of a Release Milestone get defined?
+### How does the content of a Milestone get defined?
 
 Milestones are defined as follows:
 
