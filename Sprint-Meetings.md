@@ -1,6 +1,6 @@
 Major decisions affecting the [Swarm Roadmap](https://github.com/docker/swarm/blob/master/ROADMAP.md) occur during these meetings.
 
-The expected outcome of a Sprint Meeting is to review (or define) the next Release Milestone and define the work for the next 2-week Sprint.
+The expected outcome of a Sprint Meeting is to review (or define) the next Release Milestone and organize work for the 2-week Sprint.
 
 ### Who participates?
 Sprint Meetings include the following interested parties:
