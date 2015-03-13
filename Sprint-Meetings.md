@@ -4,6 +4,7 @@ The expected outcome of a Sprint Meeting is to review (or define) the next Relea
 
 ### Who participates?
 Maintainers Contributors are those users who have demonstrated significant interest in the project (i.e., via substantial code contributions or major usage) and Partners.
+
 | Title | Role |
 |-----------|------|
 | **Maintainers** | Maintainers drive the Sprint meetings. |
