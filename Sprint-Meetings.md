@@ -9,9 +9,9 @@ The expected outcome of a Sprint Meeting is to review (or define) the next Relea
 | **Maintainers** | Maintainers drive the Sprint meetings. |
 | **Contributors** | Contributors provide feedback, offer advice, and make proposals. |
 
-Contributors are defined as those who have demonstrated significant interest in the project via substantial code contributions or major usage, and Partners.
+Contributors are defined as those who have demonstrated significant interest in the project (via substantial code contributions or major usage), and Partners.
 
-Maintainers of other Docker subsystems (Engine, Distribution, …) are welcome to attend the meeting on an optional basis unless their presence is explicitly requested. This may be the case if the focus of the meeting is the interaction of such subsystem with Swarm.
+Maintainers of other Docker subsystems (Engine, Distribution, …) are welcome to Sprint Meetings.
 
 ### How does the content of a Release Milestone get defined?
 
