@@ -6,7 +6,7 @@ The expected outcome of a Sprint Meeting is to review (or define) the next Relea
 
 | Title | Definition |
 |-----------|------|
-| **Maintainers** | Maintainers lead the project. Their duties include proposing a roadmap, reviewing and integrating contributions, and maintaining the vision of the project. |
+| **Maintainers** | Maintainers lead the project and drive the Sprint meetings. Their duties include proposing a roadmap, reviewing and integrating contributions, and maintaining the vision of the project. |
 | **Contributors** | Contributors are those users who have demonstrated significant interest in the project (i.e., via substantial code contributions or major usage) and Partners. |
 | **Community** | Every user is part of the community. |
 
