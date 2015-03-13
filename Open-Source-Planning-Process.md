@@ -3,7 +3,7 @@ A lightweight process that emphasizes openness and ensures that the Community is
 
 
 ### The Role of Maintainers
-Maintainers lead the project. Their duties include proposing the roadmap, reviewing and integrating contributions, and maintaining the vision of the project. 
+Maintainers lead the project. Their duties include proposing the [Roadmap](https://github.com/docker/swarm/blob/master/ROADMAP.md), reviewing and integrating contributions, and maintaining the vision of the project. 
 
 
 ### Open Roadmap
