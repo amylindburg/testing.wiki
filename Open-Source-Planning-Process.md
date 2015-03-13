@@ -15,7 +15,7 @@ A lightweight process that emphasizes openness and ensures that the Community is
 The [Swarm Roadmap](https://github.com/docker/swarm/blob/master/ROADMAP.md) is publicly exposed. While Maintainers propose the Roadmap, it gets discussed and refined in [Sprint Meetings](https://github.com/amylindburg/testing/wiki/Sprint-Meetings).
 
 ### Contributing to the Roadmap
-Proposals and issues can be opened by anyone; every member of the Community is welcome to participate in the discussion by providing feedback and/or offering counter-proposals. See [CONTRIBUTING.md](https://github.com/docker/swarm/blob/master/CONTRIBUTING.md).
+Proposals and issues can be opened by anyone: every member of the Community is welcome to participate in the discussion by providing feedback and/or offering counter-proposals. See [CONTRIBUTING.md](https://github.com/docker/swarm/blob/master/CONTRIBUTING.md).
 
 ### Release Milestones
 The Roadmap gets delivered progressively via Releases, which are designated by GitHub Milestones. Every Release Milestone has a corresponding [Project Page](https://github.com/amylindburg/testing/wiki) which defines the goals of the Release and identifies the work-in-progress.
