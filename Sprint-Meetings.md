@@ -1,4 +1,4 @@
-Major decisions affecting the [Swarm Roadmap](https://github.com/docker/swarm/blob/master/ROADMAP.md) occur during these meetings.
+Major decisions affecting the [Swarm Roadmap](https://github.com/docker/swarm/blob/master/ROADMAP.md) are discussed during these fortnightly meetings.
 
 The expected outcome of a Sprint Meeting is to review (or define) the next Release Milestone and organize work for the 2-week Sprint.
 
