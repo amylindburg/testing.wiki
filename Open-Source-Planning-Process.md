@@ -18,10 +18,10 @@ The [Swarm Roadmap](https://github.com/docker/swarm/blob/master/ROADMAP.md) is p
 Proposals and issues can be opened by anyone: every member of the Community is welcome to participate in the discussion by providing feedback and/or offering counter-proposals. See [CONTRIBUTING.md](https://github.com/docker/swarm/blob/master/CONTRIBUTING.md).
 
 ### Release Milestones
-The Roadmap gets delivered progressively via Releases, which are designated by GitHub Milestones. Each Milestone has a corresponding [Project Page](https://github.com/amylindburg/testing/wiki) which defines the goals of the Release and identifies work-in-progress.
+The [Roadmap](https://github.com/docker/swarm/blob/master/ROADMAP.md) gets delivered progressively via Releases, which are designated by GitHub [Milestones](https://github.com/docker/swarm/milestones). Each Milestone has a corresponding [Project Page](https://github.com/amylindburg/testing/wiki) which defines the goals of the Release and identifies work-in-progress.
 
 ### Sprint Meetings
-Major decisions affecting the Roadmap are discussed during fortnightly [Sprint Meetings](https://github.com/amylindburg/testing/wiki/Sprint-Meetings), which are open to Maintainers and Contributors (as defined under **Terminology**, above).
+Major decisions affecting the [Roadmap](https://github.com/docker/swarm/blob/master/ROADMAP.md) are discussed during fortnightly [Sprint Meetings](https://github.com/amylindburg/testing/wiki/Sprint-Meetings), which are open to Maintainers and Contributors (as defined under **Terminology**, above).
 
 ### Progress Reports
 Published by Maintainers, [Progress Reports](https://github.com/amylindburg/testing/wiki/Progress-Reports) provide summaries of recent progress. This report is also shared on the mailing list [docker-dev](https://groups.google.com/forum/#!forum/docker-dev). 
