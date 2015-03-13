@@ -23,7 +23,7 @@ Items might be moved to different Milestones or discarded altogether based on th
 
 ### What's the agenda of the meeting?
 
-Meetings center around the Release Project Page, for example: [0.2.0 Beta](https://github.com/amylindburg/testing/wiki/0.2.0-%22beta%22):
+Meetings center around Project Pages, which contain the goals for the Release Milestone.
 
 1. Review the Release Goals
   * Update as needed
