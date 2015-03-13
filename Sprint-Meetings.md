@@ -1,4 +1,4 @@
-Major decisions affecting the Roadmap and/or Project Scope occur during these meetings.
+Major decisions affecting the Roadmap occur during these meetings.
 
 The expected outcome of a Sprint Meeting is to define the next 2-week Sprint and/or milestone of the project.
 
