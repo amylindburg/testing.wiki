@@ -3,7 +3,7 @@
 * [Progress Reports](https://github.com/amylindburg/testing/wiki/Progress-Reports)
 * [Project Pages](https://github.com/amylindburg/testing/wiki)
   * [0.2.0 Milestone](https://github.com/amylindburg/testing/wiki/0.2.0-Milestone-Project-Page)
-  * [0.3.0 Milestone](https://github.com/amylindburg/testing/wiki/0.3.0-Milestone-Project-Page)
+  * [0.3.0 Milestone](https://github.com/amylindburg/testing/wiki/1.0.0-Milestone-Project-Page)
 
 #### Process
 * [Open Source Planning Process](https://github.com/amylindburg/testing/wiki/Open-Source-Planning-Process)
