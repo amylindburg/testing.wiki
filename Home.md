@@ -7,7 +7,7 @@ Project Pages define the goals of each Milestone and identify current progress.
 | Version | Milestone | Project Page | Target Date |
 |-----------|------|-----|------|
 | 0.2.0 |  [Milestone](https://github.com/docker/swarm/milestones/0.2.0) | [Project Page](https://github.com/amylindburg/testing/wiki/0.2.0-Milestone-Project-Page) | 04/07/2015 |
-| 0.3.0 |  (add milestone) | [Project Page](https://github.com/amylindburg/testing/wiki/0.3.0-Milestone-Project-Page) | 06/02/2015 - draft|
+| 1.0.0 |  (add milestone) | [Project Page](https://github.com/amylindburg/testing/wiki/1.0.0-Milestone-Project-Page) | 06/02/2015 - draft|
 
 
 
